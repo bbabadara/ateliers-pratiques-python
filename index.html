@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours Python POO → Flask</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-green-700 text-white">
+        <div class="max-w-5xl mx-auto px-6 py-12">
+            <p class="text-green-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation Python</p>
+            <h1 class="text-3xl sm:text-4xl font-bold mt-2">Python POO → Architecture par couches → Flask</h1>
+            <p class="mt-3 text-green-100">20 ateliers pratiques guidés en Python pur (3.10+), puis une montée en puissance vers Flask avec pip. Chaque atelier = un cours détaillé, un exercice guidé et un exercice libre. Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-xl font-bold text-slate-700 mb-6">Choisissez votre atelier</h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4">🟦 Phase 1 — Fondamentaux Python (Python pur, pas de pip)</div>
+
+            <a href="atelier-00-premier-programme/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">00</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Premier programme</h3>
+                <p class="mt-1 text-sm text-slate-500">Python 3.10, print, variables, input, exécution python main.py</p>
+            </a>
+
+            <a href="atelier-01-operateurs-saisie/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">01</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Opérateurs et saisie</h3>
+                <p class="mt-1 text-sm text-slate-500">input, opérateurs arithmétiques, conversions int/float</p>
+            </a>
+
+            <a href="atelier-02-structures-controle/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">02</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Structures de contrôle</h3>
+                <p class="mt-1 text-sm text-slate-500">if/elif/else, boucles for/while, break/continue</p>
+            </a>
+
+            <a href="atelier-03-listes-dictionnaires-fonctions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">03</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Listes, dictionnaires, fonctions</h3>
+                <p class="mt-1 text-sm text-slate-500">list, dict, def, return, paramètres par défaut</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 2 — Programmation Orientée Objet (Python pur)</div>
+
+            <a href="atelier-04-classes-objets/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">04</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Classes et objets</h3>
+                <p class="mt-1 text-sm text-slate-500">class, __init__, self, instanciation</p>
+            </a>
+
+            <a href="atelier-05-encapsulation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">05</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Encapsulation</h3>
+                <p class="mt-1 text-sm text-slate-500">_attribut, @property, @setter, validation</p>
+            </a>
+
+            <a href="atelier-06-heritage/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">06</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Héritage</h3>
+                <p class="mt-1 text-sm text-slate-500">class Fille(Parent), super(), réutilisation</p>
+            </a>
+
+            <a href="atelier-07-polymorphisme/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">07</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Polymorphisme</h3>
+                <p class="mt-1 text-sm text-slate-500">redéfinition de méthodes, isinstance, duck typing</p>
+            </a>
+
+            <a href="atelier-08-classes-abstraites/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">08</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Classes abstraites</h3>
+                <p class="mt-1 text-sm text-slate-500">abc.ABC, @abstractmethod, classes concrètes</p>
+            </a>
+
+            <a href="atelier-09-interfaces-protocoles/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">09</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Interfaces / Protocoles</h3>
+                <p class="mt-1 text-sm text-slate-500">typing.Protocol, duck typing, abc</p>
+            </a>
+
+            <a href="atelier-10-enums-dataclasses/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">10</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Enums et dataclasses</h3>
+                <p class="mt-1 text-sm text-slate-500">Enum, @dataclass, f-strings, typing</p>
+            </a>
+
+            <a href="atelier-11-exceptions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">11</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Exceptions</h3>
+                <p class="mt-1 text-sm text-slate-500">try/except/finally, raise, exceptions personnalisées</p>
+            </a>
+
+            <a href="atelier-12-collections/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">12</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Collections</h3>
+                <p class="mt-1 text-sm text-slate-500">list, set, dict, collections, tri</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 3 — Architecture par couches (Console, Python pur, AVANT Flask)</div>
+
+            <a href="atelier-13-architecture-couches-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">13</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Architecture en couches</h3>
+                <p class="mt-1 text-sm text-slate-500">Modèle, DAO, Service, Menu console (input)</p>
+            </a>
+
+            <a href="atelier-14-persistence-fichier-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">14</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Persistance fichier</h3>
+                <p class="mt-1 text-sm text-slate-500">json, csv, pathlib, sauvegarde/chargement</p>
+            </a>
+
+            <a href="atelier-15-projet-bibliotheque-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">15</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Projet Bibliothèque (console)</h3>
+                <p class="mt-1 text-sm text-slate-500">Fil rouge complet en Python pur, menu avec rôles</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 4 — Flask (pip requis)</div>
+
+            <a href="atelier-16-flask-initiation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">16</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Initiation Flask</h3>
+                <p class="mt-1 text-sm text-slate-500">pip, routes @app.route, démarrage app.run()</p>
+            </a>
+
+            <a href="atelier-17-flask-templates-jinja2/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">17</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Flask + Templates Jinja2</h3>
+                <p class="mt-1 text-sm text-slate-500">render_template, boucles Jinja2, formulaires</p>
+            </a>
+
+            <a href="atelier-18-flask-sqlalchemy/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">18</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Flask + SQLAlchemy</h3>
+                <p class="mt-1 text-sm text-slate-500">Modèles ORM, base SQLite, requêtes</p>
+            </a>
+
+            <a href="atelier-19-api-rest-flask/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">19</span>
+                <h3 class="mt-3 font-semibold text-slate-800">API REST Flask</h3>
+                <p class="mt-1 text-sm text-slate-500">jsonify, routes JSON, codes HTTP, curl</p>
+            </a>
+
+            <a href="atelier-20-authentification-flask/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-green-100 text-green-700 font-bold text-sm">20</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Authentification Flask</h3>
+                <p class="mt-1 text-sm text-slate-500">Flask-Login, sessions, rôles, protection</p>
+            </a>
+
+            <div class="mt-10 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-lg font-bold text-slate-700">🏛️ Projet final — Bibliothèque numérique (Flask)</h2>
+                <p class="mt-2 text-slate-600">L'application complète avec toutes les notions : authentification, rôles, CRUD, emprunts, statistiques, API REST et interface Flask.</p>
+                <a href="bibliotheque-flask/README.md" class="mt-4 inline-block bg-green-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-green-700 transition">Voir le projet final</a>
+            </div>
+
+            <p class="mt-10 text-center text-sm text-slate-400">
+                Prérequis : Python 3.10+. Pour les ateliers 16-20 : pip + Flask.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>

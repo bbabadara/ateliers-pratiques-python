@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Ajouter un livre</h1>
+<form method="post">
+    <label>Titre : <input type="text" name="titre"></label><br><br>
+    <label>Auteur : <input type="text" name="auteur"></label><br><br>
+    <button type="submit">Ajouter</button>
+</form>
+<a href="{{ url_for('lister_livres') }}">Retour</a>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Liste des livres</h1>
+<a href="{{ url_for('ajouter_livre') }}">Ajouter un livre</a>
+
+{% if livres %}
+    <ul>
+        {% for livre in livres %}
+            <li>
+                {{ livre.titre }} par {{ livre.auteur }}
+                {% if livre.disponible %} (Disponible){% else %} (Indisponible){% endif %}
+                | <a href="{{ url_for('supprimer_livre', id=livre.id) }}">Supprimer</a>
+            </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>Aucun livre.</p>
+{% endif %}
+{% endblock %}
