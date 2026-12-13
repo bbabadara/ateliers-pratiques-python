@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  # Conteneur Python avec JDK 21 et Maven
+  python:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/workspace/
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+
+volumes:

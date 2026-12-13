@@ -91,3 +91,31 @@ python manage.py runserver
 ```
 
 ---
+
+## 🔗 Parcours et liens vers les autres cours
+
+Ce cours fait partie d'un ensemble de 6 supports pédagogiques disponibles dans le dossier parent `cours-php/`.
+
+| Cours | Dossier | Thème principal | Niveau |
+|-------|---------|-----------------|--------|
+| **PHP POO → Laravel** | `cours-php/` | POO, architecture type Laravel, API REST, projet bibliothèque | Débutant → Avancé |
+| **PHP Fondamentaux** | `cours-php-fondamentaux/` | Syntaxe, console CLI, procédural, sessions, PDO, fichiers, sécurité, SPA, MVC maison | Débutant → Intermédiaire |
+| **Java** | `cours-java/` | POO, architecture en couches, Spring Boot, MVC, JPA, API REST, Security | Intermédiaire → Avancé |
+| **UML** | `cours-uml/` | Cas d'utilisation, classes, séquences, activités, états, composants, déploiement (StarUML) | Conception |
+| **MERISE** | `cours-merise/` | MCD, MLD, MPD, MCT, MLT, MOT | Conception |
+
+### 🗺️ Parcours suggéré depuis ce cours
+
+1. **Java** — pour approfondir Spring Boot et l'architecture en couches professionnelle
+2. **PHP Fondamentaux** — pour découvrir la programmation procédurale web
+3. **UML / MERISE** — pour modéliser avant de coder (conception)
+
+### 🏗️ Projet interconnecté
+
+Un **projet transversal Médiathèque complète** assemble tous les cours :
+- API REST Java (Spring Boot)
+- Interface web PHP procédural (consomme l'API Java)
+- Scripts Python d'automatisation
+- Conception UML et MERISE
+
+Voir : `../projet-intercours/README.md`
