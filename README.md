@@ -1,13 +1,16 @@
-# Cours Python — Des fondamentaux à Flask
+# Cours Python — Des fondamentaux à Flask & Django
 
-Progression pédagogique en **20 ateliers pratiques + projet final** pour apprendre la programmation en Python, de zéro jusqu'à une architecture professionnelle avec **Flask**.
+🔗 **Dépôt GitHub :** [bbabadara/ateliers-pratiques-python](https://github.com/bbabadara/ateliers-pratiques-python) (public)
+
+Progression pédagogique en **20 ateliers pratiques + projet final** pour apprendre la programmation en Python, de zéro jusqu'à une architecture professionnelle avec **Flask** et **Django**.
 
 ## Philosophie du cours
 
 1. **Python pur d'abord** (ateliers 00 → 15) : aucun outil de package (ni pip, ni virtualenv), ni framework. On exécute avec `python3` ou `python` uniquement.
 2. **Architecture par couches avant Flask** (ateliers 13 → 15) : on sépare Modèle, DAO/Repository, Service et Présentation (menu console) en Python pur, pour comprendre pourquoi Flask existe.
-3. **Flask ensuite** (ateliers 16 → 20) : pip, routes, templates Jinja2, SQLAlchemy, API REST, authentification.
-4. **Projet final** : application complète de gestion de bibliothèque numérique (fil rouge).
+3. **Flask ensuite** (ateliers 16 → 19) : pip, routes, templates Jinja2, SQLAlchemy, API REST, authentification.
+4. **Django** (atelier 20) : découverte du framework "batteries included" (projet, app, modèles, admin, MTV, authentification).
+5. **Projet final** : application complète de gestion de bibliothèque numérique (fil rouge).
 
 ## Prérequis
 
@@ -27,6 +30,7 @@ Aucune installation de pip n'est requise pour les 15 premiers ateliers.
    - **`exercice-libre/`** : un énoncé autonome, sans guide, pour pratiquer en solo.
 4. Les ateliers 13 à 15 utilisent un **menu console** (`input()`) pour mettre en pratique l'architecture par couches sans Flask.
 5. À partir de l'atelier 16, on introduit **pip** et **Flask**.
+6. L'atelier 20 introduit **Django** (`pip install django`).
 
 ## Sommaire des ateliers
 
@@ -50,9 +54,9 @@ Aucune installation de pip n'est requise pour les 15 premiers ateliers.
 | 15 | Projet Bibliothèque (console) | Fil rouge complet en Python pur | Python pur |
 | 16 | Initiation Flask | pip, routes, @app.route | pip + Flask |
 | 17 | Flask + Templates Jinja2 | render_template, formulaires | pip + Flask |
-| 18 | Flask + SQLAlchemy | Modèles, base de données | pip + Flask |
+| 18 | Flask + SQLAlchemy | Modèles ORM, base SQLite | pip + Flask |
 | 19 | API REST Flask | jsonify, routes JSON, codes HTTP | pip + Flask |
-| 20 | Authentification Flask | Flask-Login, sessions, rôles | pip + Flask |
+| 20 | **Django** | startproject, startapp, modèles, admin, MTV | pip + Django |
 
 ## Projet final
 
@@ -75,6 +79,15 @@ Pour les ateliers Flask (à partir du 16), utilisez pip :
 ```bash
 pip install flask
 python app.py
+```
+
+Pour l'atelier 20 (Django) :
+
+```bash
+pip install django
+django-admin startproject mon_projet
+cd mon_projet
+python manage.py runserver
 ```
 
 ---
